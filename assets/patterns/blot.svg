@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+  <style>svg{fill:#232421}</style>
+  <filter id="bleed" x="-25%" y="-25%" width="150%" height="150%">
+    <feTurbulence baseFrequency=".07" numOctaves="4" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="20" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <path filter="url(#bleed)" d="M30 50C19 27 60 17 70 21C130-15 162 47 143 55C169 89 116 113 89 101C57 120 11 89 30 50"/>
+  <circle cx="16" cy="27" r="5"/><circle cx="162" cy="84" r="7"/><circle cx="172" cy="95" r="2"/>
+</svg>

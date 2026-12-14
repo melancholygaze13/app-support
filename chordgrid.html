@@ -4,16 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Create guitar and bass chord sheets, choose chords by symbol, compose in a key, and share editable projects with ChordGrid for iPhone, iPhone Duo, and iPad." />
-    <meta name="theme-color" content="#f5f2ec" />
+    <meta name="theme-color" content="#f5f1e8" />
     <title>ChordGrid - App Details</title>
-    <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";if(t==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#101314"}})()</script>
+    <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";if(t==="dark"){document.documentElement.dataset.theme="dark";document.querySelector('meta[name="theme-color"]').content="#111315"}})()</script>
+    <link rel="icon" href="assets/patterns/seal.svg" />
     <link rel="stylesheet" href="styles.css?v=dev" />
   </head>
   <body>
+    <div class="marble" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href="index.html"><span class="brand-monogram" aria-hidden="true">DK</span><span>Dzmitry Kurski</span></a>
       <div class="header-actions">
-        <p>Independent app developer</p>
+        <span class="clock">Tokyo <time></time></span>
         <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
           <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z" /></svg>
           <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
@@ -31,74 +33,192 @@
         </div>
         <div class="product-hero-actions">
           <a class="app-store-badge" href="https://apps.apple.com/us/app/chordgrid/id6796872043?itscg=30200&amp;itsct=apps_box_badge&amp;mttnsubad=6796872043">
-            <img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1787184000" alt="Download on the App Store" width="245" height="82" />
+            <img src="assets/ChordGrid/store.svg" alt="Download on the App Store" width="245" height="82" />
           </a>
           <div class="product-meta"><span>Version 1.3.0</span><span>iPhone, iPhone Duo &amp; iPad</span><span>iOS &amp; iPadOS 26+</span></div>
         </div>
       </header>
 
-      <figure class="product-reel" style="background-image: url('assets/ChordGrid/header-poster.jpg')">
-        <video class="product-reel-video" autoplay muted loop playsinline preload="metadata" poster="assets/ChordGrid/header-poster.jpg" aria-label="ChordGrid logo surrounded by guitar chord diagrams">
-          <source src="assets/ChordGrid/header-loop.mp4" type="video/mp4" />
-        </video>
-      </figure>
+      <section class="demo" id="demo" aria-labelledby="demo-title" hidden>
+        <div>
+          <h2 id="demo-title">Try a chord</h2>
+          <p>Pick an instrument and a chord to see where your fingers go.</p>
+          <fieldset><legend>Instrument</legend>
+            <label><input type="radio" name="instrument" value="Guitar" checked />Guitar</label>
+            <label><input type="radio" name="instrument" value="Bass" />Bass</label>
+          </fieldset>
+          <fieldset><legend>Chord</legend>
+            <label><input type="radio" name="chord" value="Cmaj7" checked />Cmaj7</label>
+            <label><input type="radio" name="chord" value="Am" />Am</label>
+            <label><input type="radio" name="chord" value="Dm" />Dm</label>
+            <label><input type="radio" name="chord" value="G" />G</label>
+          </fieldset>
+          <label class="paper-toggle">Sheet preview<input type="checkbox" role="switch" /></label>
+        </div>
+        <figure>
+          <div class="diagram">
+            <div class="diagram-heading"><strong></strong><span><small></small> · Standard tuning</span></div>
+            <svg viewBox="0 0 240 236" role="img"></svg>
+          </div>
+          <figcaption class="annotation">
+            <span><b aria-hidden="true">●</b> Press</span>
+            <span><b aria-hidden="true">○</b> Open</span>
+            <span><b aria-hidden="true">×</b> Mute</span>
+          </figcaption>
+        </figure>
+      </section>
 
       <section class="whats-new" aria-labelledby="whats-new-title">
         <h2 id="whats-new-title">What’s new in 1.3.0</h2>
-        <p>ChordGrid has a fresh new look: a cleaner, more consistent design in Light and Dark, with cards, buttons, and selections that match on every screen and Pro features that are easier to spot. On iPad, the editor keeps your sheet in view as a grid of large chord tiles you can drag to reorder, and the Chord Library, Projects, and Settings use the whole screen. Unfold iPhone Duo and the editor splits at the fold, with your chord on one side and your sheet on the other. Editing is smoother, Export opens faster, and layouts work better at larger text sizes.</p>
+        <p>A refreshed interface in light and dark, a wider editor on iPad and iPhone Duo, and faster access to Export. Larger text now fits more comfortably throughout the app.</p>
       </section>
 
-      <div class="showcase">
-        <section class="showcase-row showcase-row--text" aria-labelledby="large-screens-title">
-          <div class="showcase-copy">
-            <h2 id="large-screens-title">Made for iPad and iPhone Duo</h2>
-            <p>Edit with your sheet always in view. On iPad, the editor’s columns scroll on their own and wide layouts show your sheet as a grid of large chord tiles you can drag to reorder. Projects shows a preview of each sheet, Preview shows your page like paper, and Export opens right from the share button. On an unfolded iPhone Duo, the editor splits at the fold, and every screen keeps clear of it.</p>
-          </div>
-        </section>
-
-        <section class="showcase-row showcase-row--text" aria-labelledby="by-symbol-title">
-          <div class="showcase-copy">
-            <h2 id="by-symbol-title">Choose chords by symbol</h2>
-            <p>Pick a root, chord type, and optional bass note or inversion from major, minor, diminished, augmented, suspended, sixth, and seventh chords, with sharp or flat spelling. Swipe through compatible voicings, including your matching personal chords, then load one for editing or add it to your sheet. Selections can be undone, and a warning appears if an edited diagram no longer matches its symbol.</p>
-          </div>
-        </section>
-
-        <section class="showcase-row showcase-row--text" aria-labelledby="key-title">
-          <div class="showcase-copy">
-            <h2 id="key-title">Compose in a key with Pro</h2>
-            <p>Choose any major or natural-minor key to see its seven chords as pads with Roman-numeral roles and diagrams. Tap a pad to add its best voicing without changing your draft, or touch and hold it to choose another. Chord names follow the key signature, and your key is saved with the project without ever transposing existing chords.</p>
-          </div>
-        </section>
-
-        <section class="showcase-row showcase-row--text" aria-labelledby="diagrams-title">
-          <div class="showcase-copy">
-            <h2 id="diagrams-title">Create precise chord diagrams</h2>
-            <p>Choose guitar or bass, place fretted notes, and mark open or muted strings. Set the starting fret and capo position, customize the tuning across your sheet, name chords, and use undo and redo as you work.</p>
-          </div>
-        </section>
-
-        <section class="showcase-row showcase-row--text" aria-labelledby="library-title">
-          <div class="showcase-copy">
-            <h2 id="library-title">Keep your chords close</h2>
-            <p>Start with built-in six-string guitar voicings for all twelve roots, or save the chord you’re editing directly to your personal library for reuse across projects. Search by name, browse favorites and recently used chords, and filter by instrument, string count, tuning, and capo.</p>
-          </div>
-        </section>
-      </div>
-
-      <div class="feature-grid">
+      <div id="features" class="feature-grid">
         <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#9cdec0" d="M0 0H480V172H0z"/>
+              <circle cx="345" cy="94" r="118" fill="#115a49"/>
+              <g transform="rotate(-16 170 86)" fill="none" stroke="#1b2622" stroke-width="2">
+                <path d="M-50 13Q106 2 252 13T540 12M-50 29Q87 17 251 29T540 28M-50 45Q108 32 252 45T540 44M-50 61Q80 48 252 61T540 60M-50 77Q93 64 252 77T540 76M-50 93Q85 80 252 93T540 92"/>
+              </g>
+              <path fill="#152721" d="M95-8l23-1-18 191-25 3zm65-9 22-1-17 199-24 4z"/>
+              <path fill="#152721" d="M50 54l156-32-3 28L46 82zm-9 63 158-32-4 30-157 30z"/>
+              <path fill="#f3eedc" d="M282 72q17-91 98-78l33 12-10 5 15 3-10 1c79 63 18 179-66 157 94 0 111-149 14-148-40 0-58 24-74 48Z"/>
+              <circle cx="347" cy="92" r="12" fill="#f3eedc"/>
+            </svg>
+          </div>
+          <h2>Choose chords by symbol</h2>
+          <p>Pick a root, chord type and optional bass note. Compare voicings, including your saved shapes, then add one to the sheet.</p>
+        </section>
+        <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#162d29" d="M0 0H480V172H0z"/>
+              <circle cx="197" cy="87" r="73" fill="#ee805f"/>
+              <g fill="none" stroke="#e9ecd8" stroke-width="2">
+                <path d="M-10 22C126-42 181 171 325 55S469 9 520 18"/>
+                <path d="M-10 37C122-24 183 185 327 71S469 26 520 35"/>
+                <path d="M-10 52C119-6 185 199 329 87S469 43 520 52"/>
+                <path d="M-10 67C115 12 187 213 331 103S469 60 520 69"/>
+                <path d="M-10 82C112 30 189 227 333 119S469 77 520 86"/>
+                <path d="M-10 97C108 48 191 241 335 135S469 94 520 103"/>
+              </g>
+              <g fill="#89dfb9"><circle cx="70" cy="71" r="15"/><circle cx="288" cy="123" r="25"/><circle cx="370" cy="29" r="11"/></g>
+            </svg>
+          </div>
+          <h2>Compose in a key with Pro</h2>
+          <p>Choose a major or natural minor key. Tap one of its seven pads to add a chord, or hold to pick another voicing.</p>
+        </section>
+        <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#e8e2d1" d="M0 0H480V172H0z"/>
+              <path fill="#66ba96" d="M-17 156Q107 38 436-28L281 33 476-8 383 28l119-18-147 47 45-6Q109 137 44 206L1 186l31-30-54 32Z"/>
+              <g transform="rotate(13 245 86)">
+                <path stroke="#1e302a" stroke-width="3" fill="none" d="M100-56v300M151-56v300M202-56v300M253-56v300M304-56v300M355-56v300M35 2h406M35 57h406M35 112h406M35 167h406"/>
+                <g fill="#152721"><circle cx="151" cy="84" r="19"/><circle cx="202" cy="84" r="19"/><circle cx="304" cy="30" r="19"/></g>
+                <circle cx="253" cy="139" r="19" fill="#ee7853" stroke="#152721" stroke-width="3"/>
+              </g>
+            </svg>
+          </div>
+          <h2>Create precise diagrams</h2>
+          <p>Set the starting fret, capo and tuning. Place notes, mark open or muted strings, and undo changes as you go.</p>
+        </section>
+        <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#1e5d50" d="M0 0H480V172H0z"/>
+              <g transform="translate(238 158)">
+                <path d="M-2 2C-34 2-104-119-85-153-63-192 59-191 82-148 100-110 30 1-2 2Z" fill="#101f1e" transform="rotate(-52)"/>
+                <path d="M-2 2C-34 2-104-119-85-153-63-192 59-191 82-148 100-110 30 1-2 2Z" fill="#75ceaa" transform="rotate(-22)"/>
+                <path d="M-2 2C-34 2-104-119-85-153-63-192 59-191 82-148 100-110 30 1-2 2Z" fill="#f2ebd8" transform="rotate(9)"/>
+                <g transform="rotate(45)">
+                  <path d="M-2 2C-34 2-104-119-85-153-63-192 59-191 82-148 100-110 30 1-2 2Z" fill="#162a26"/>
+                  <circle cy="-110" r="35" fill="none" stroke="#92e2be" stroke-width="2"/>
+                  <circle cy="-110" r="26" fill="none" stroke="#92e2be" stroke-width="2"/>
+                  <circle cy="-110" r="13" fill="#ee805f"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <h2>Keep your chords close</h2>
+          <p>Browse built-in guitar shapes or save your own. Filter the library by instrument, string count, tuning and capo.</p>
+        </section>
+        <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#18332e" d="M0 0H480V172H0z"/>
+              <g transform="rotate(-16 240 86)">
+                <path fill="#407f6b" d="M-22 12h160v240H-22z"/>
+                <path fill="#88d4b0" d="M68-8h160v240H68z"/>
+                <path fill="#f3ecd9" d="M164-26h160v240H164z"/>
+                <path fill="#eb7858" d="M260-44h160v240H260z"/>
+                <path stroke="#17342e" stroke-width="3" d="M186 3h54m-54 12h54m-54 12h54m-54 12h54M186 92h54m-54 12h54m-54 12h54m-54 12h54"/>
+                <g fill="#163a34">
+                  <circle cx="112" cy="38" r="17"/><circle cx="112" cy="127" r="17"/>
+                  <path d="M282-4h52v52h-52zm65 0h52v52h-52zm-65 66h52v52h-52zm65 0h52v52h-52zm-65 66h52v52h-52zm65 0h52v52h-52z"/>
+                </g>
+                <circle cx="373" cy="88" r="16" fill="#94dfb8"/>
+              </g>
+            </svg>
+          </div>
           <h2>Build organized chord sheets</h2>
           <p>Add multiple diagrams, reorder them with drag and drop or menu actions, and reopen any chord for editing. Preview the completed sheet before exporting, choose a light or dark sheet style, and rely on automatic project saving. Chord thumbnails follow the app’s appearance, while your sheet style is used for Preview and exports.</p>
         </section>
         <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#99d7bc" d="M0 0H480V172H0z"/>
+              <circle cx="115" cy="120" r="92" fill="#ee805f"/>
+              <path d="M-30 137Q109 226 240 78M-40 123Q96 209 235 74M-55 105Q85 194 230 70" fill="none" stroke="#17342e" stroke-width="2"/>
+              <path fill="#f5eedb" d="M106 65L420 10 279 150 220 96Z"/>
+              <path fill="#145340" d="M106 65L420 10 220 96 205 145 197 84Z"/>
+              <path fill="#1e302a" d="M205 145L220 96 250 123Z"/>
+              <path fill="#5aaf91" d="M197 84L420 10 220 96 205 145Z"/>
+              <path fill="#f5eedb" d="M358 142l101-32-54 56-13-19Z"/>
+              <path fill="#17342e" d="M358 142l101-32-67 37-8 12-1-15Z"/>
+            </svg>
+          </div>
           <h2>Share editable projects</h2>
           <p>Export complete projects as .chordgrid files and share them with other ChordGrid users to continue editing. Import through Files or open projects from other apps. Keep both copies, or replace an existing project while retaining a recovery copy.</p>
         </section>
         <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#eae4d3" d="M0 0H480V172H0z"/>
+              <g transform="translate(240 89) rotate(-12)">
+                <ellipse rx="186" ry="127" fill="#19342f"/>
+                <ellipse rx="161" ry="107" fill="#276653"/>
+                <ellipse rx="131" ry="90" fill="#4a997b"/>
+                <ellipse rx="100" ry="72" fill="#88d4af"/>
+                <ellipse rx="70" ry="54" fill="#eee7d6"/>
+                <ellipse rx="40" ry="36" fill="#162f2b"/>
+                <circle r="13" fill="#ee805f"/>
+                <path d="M-236 0H-48M48 0H236M-236-9H-49M49 9H236" stroke="#f4efdd" stroke-width="2"/>
+              </g>
+            </svg>
+          </div>
           <h2>Privacy by default</h2>
           <p>No account is required, and ChordGrid does not use analytics or tracking. Your projects, personal chords, and preferences are stored on your device. You choose what to export and share.</p>
         </section>
         <section>
+          <div class="print">
+            <svg viewBox="0 0 480 172" aria-hidden="true" focusable="false">
+              <path fill="#1a302c" d="M0 0H480V172H0z"/>
+              <g transform="rotate(-9 240 86)">
+                <path fill="#ee805f" d="M-15-51h178a55 55 0 0 1 0 110h-26l-49 32 9-32H-15Z"/>
+                <path fill="#f1ead6" d="M45 99h107a50 50 0 0 1 50 50v60H45a55 55 0 0 1 0-110Z"/>
+                <path fill="#84d6b1" d="M305 9h146a66 66 0 0 1 0 132h-77l-56 39 10-39h-23a66 66 0 0 1 0-132Z"/>
+                <g fill="none" stroke="#17342e" stroke-width="2">
+                  <ellipse cx="357" cy="75" rx="72" ry="56"/>
+                  <ellipse cx="357" cy="75" rx="38" ry="56"/>
+                  <path d="M285 75h144M357 19v112M295 47q62 15 124 0M295 103q62-15 124 0"/>
+                </g>
+                <g fill="#17342e"><circle cx="57" cy="141" r="10"/><circle cx="91" cy="141" r="10"/><circle cx="125" cy="141" r="10"/></g>
+              </g>
+            </svg>
+          </div>
           <h2>Available in eight languages</h2>
           <p>Use ChordGrid in English, German, Spanish, French, Italian, Japanese, Russian, or Simplified Chinese.</p>
         </section>

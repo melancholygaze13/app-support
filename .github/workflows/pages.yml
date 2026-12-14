@@ -25,7 +25,8 @@ jobs:
       - name: Build site
         run: |
           mkdir _site
-          cp -R index.html chordgrid.html styles.css script.js assets chordgrid _site/
+          cp -R 404.html index.html chordgrid.html styles.css script.js assets chordgrid _site/
+          sed -i 's|<base href="./" />|<base href="/app-support/" />|' _site/404.html
           version="${GITHUB_SHA::8}"
           find _site -name '*.html' -exec sed -i "s/?v=dev\"/?v=${version}\"/g" {} +
           if grep -rn '?v=dev"' _site; then

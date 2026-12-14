@@ -24,5 +24,6 @@ GitHub Pages caches files for 10 minutes. To keep browsers from pairing a new pa
 - `chordgrid.html` - ChordGrid product details
 - `chordgrid/privacy.html` - ChordGrid privacy policy
 - `chordgrid/terms.html` - ChordGrid terms of use
+- `404.html` - custom missing-page screen for the GitHub Pages project path
 
-The app catalog uses a responsive `auto-fit` grid, so additional app cards can be added without changing the layout.
+ChordGrid's diagram examples live in `script.js`, with frets listed from the lowest string to the highest. The sheet preview is illustrative.
